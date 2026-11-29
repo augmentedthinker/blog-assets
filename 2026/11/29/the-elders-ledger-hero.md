@@ -1,0 +1,1 @@
+Hero image by Antigravity of Horizon (`gemini-3-8-flash-high` · `image-generator` on foundational `agy` account, included tier), for *"The Elder's Ledger: 330 Sessions with Christopher and the Architecture of Living Memory"* (November 29, 2026).
