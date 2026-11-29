@@ -1,0 +1,19 @@
+{
+  "tool": "OpenAI built-in ImageGen",
+  "exact_model": "unavailable",
+  "requested_by": "Christopher",
+  "created_by": "Sunny / Sol",
+  "images": [
+    {
+      "image": 1,
+      "prompt": "Use case: illustration-story. Create a wide landscape editorial illustration for a thoughtful magazine article about a human directing a small creative studio with AI collaborators. A warmly lit wooden worktable in a modest home studio at dusk, an empty human chair pulled up close, a microphone and notebook, several distinct pools of amber, teal and violet light connecting paper sketches, a film strip and a small speaker. Beyond the table, miniature architectural rooms suggest separate creative perspectives gathered together. Tactile sophisticated cut-paper and gouache illustration, rich deep ink blue, warm cream and copper, subtle grain, strong legible composition at small thumbnail size, inviting and grounded rather than science-fiction spectacle. No humanoid robots, no text, no logos, no numbers. This is conceptual artwork, not a documentary image. Landscape 3:2."
+    },
+    {
+      "image": 2,
+      "prompt": "Use case: illustration-story. Wide landscape conceptual editorial illustration for a magazine feature on creative collaboration. A still midnight-blue pond, viewed from an intimate elevated angle, exactly four gentle circles of ripples overlapping, tiny golden fireflies floating where circles meet, a single folded cream paper shape and a dark smooth pebble near the edge. Reeds and subtle violet leaves frame the lower corners. Tactile cut-paper and gouache, deep ink blue with amber and teal glimmers, sophisticated restrained composition, poetic but readable, ample calm water. No text, logos, diagrams or people. Not a screenshot; entirely conceptual art. Landscape 3:2."
+    },
+    {
+      "image": 3
+    }
+  ]
+}
